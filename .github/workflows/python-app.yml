@@ -26,7 +26,7 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install pylint pytest
+        pip install pylint pytest coverage
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Lint with pylint
       run: |
@@ -35,4 +35,4 @@ jobs:
         pylint transform.py
     - name: Test with pytest
       run: |
-        pytest test.py
+        coverage run -m pytest test.py
