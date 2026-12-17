@@ -33,6 +33,7 @@ jobs:
         pylint main.py
         pylint test.py
         pylint transform.py
-    - name: Test with pytest
+    - name: Test with coverage and pytest
       run: |
         coverage run -m pytest test.py
+        coverage report -m
