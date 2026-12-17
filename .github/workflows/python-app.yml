@@ -35,4 +35,4 @@ jobs:
         pylint transform.py
     - name: Test with pytest
       run: |
-        pytest
+        pytest test.py
