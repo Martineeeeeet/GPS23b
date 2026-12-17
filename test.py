@@ -2,8 +2,9 @@
 import unittest
 import transform
 
-""" Classe test"""
+
 class TestStringMethods(unittest.TestCase):
+    """ Classe test"""
 
     def test_is_upper(self):
         """TEST: string to upper case"""
