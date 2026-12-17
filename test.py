@@ -1,7 +1,8 @@
+""" Tests"""
 import unittest
 import transform
 
-
+""" Classe test"""
 class TestStringMethods(unittest.TestCase):
 
     def test_is_upper(self):
@@ -10,12 +11,12 @@ class TestStringMethods(unittest.TestCase):
         self.assertEqual(sting, "HELLO")
 
     def test_is_lower(self):
-        """TEST: string to upper case"""
+        """TEST: string to lower case"""
         sting = transform.to_lower_case("HELLO")
         self.assertEqual(sting, "hello")
 
     def test_is_capitalize(self):
-        """TEST: string to upper case"""
+        """TEST: string capitalized"""
         sting = transform.to_capitalize("HELLO")
         self.assertEqual(sting, "Hello")
 
